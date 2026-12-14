@@ -15,7 +15,7 @@ wasmtime = { version = "=48.0.8", default-features = false, features = ["anyhow"
 wit-component = { version = "=0.263.0", features = ["dummy-module"] }
 wit-parser = "=0.263.0"
 wasmprinter = "=0.263.0"
-wat = "=1.263.0"
+wat = "=1.264.0"
 
 [lints]
 workspace = true
