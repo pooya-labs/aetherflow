@@ -10,7 +10,7 @@ description = "Single-node execution runtime and in-memory repository for Aether
 [dependencies]
 aetherflow-core = { version = "0.1.0", path = "../aetherflow-core" }
 aetherflow-wasm = { version = "0.1.0", path = "../aetherflow-wasm" }
-tokio = { version = "=1.54.1", features = ["macros", "rt-multi-thread", "sync", "time"] }
+tokio = { version = "=1.54.2", features = ["macros", "rt-multi-thread", "sync", "time"] }
 
 [[bench]]
 name = "scheduler"
